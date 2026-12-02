@@ -1,0 +1,72 @@
+<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_LED' -->
+<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Fan' -->
+<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Pump' -->
+<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Buzzer' -->
+<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Servo' -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="3">
+<title>Smart Home</title>
+<style>
+  body { font-family: Arial, sans-serif; background:#f2f2f2; margin:0; padding:16px; }
+  h1 { font-size:22px; margin:0 0 12px 0; }
+  .box { background:#fff; border-radius:8px; padding:12px; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; }
+  td { padding:6px 4px; border-bottom:1px solid #eee; }
+  td.v { text-align:right; font-weight:bold; }
+  form { display:inline; }
+  button { font-size:16px; padding:10px 14px; margin:4px 2px; border:0; border-radius:6px; cursor:pointer; }
+  .on  { background:#2e7d32; color:#fff; }
+  .off { background:#9e9e9e; color:#fff; }
+  .row { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #eee; padding:4px 0; }
+</style>
+</head>
+<body>
+<h1>Smart Home</h1>
+
+<div class="box">
+  <table>
+    <tr><td>Temperatur (&deg;C)</td><td class="v">:="SmartHome_DB".Temp:</td></tr>
+    <tr><td>Luftfeuchte (%)</td><td class="v">:="SmartHome_DB".Humidity:</td></tr>
+    <tr><td>Bodenfeuchte (roh)</td><td class="v">:="SmartHome_DB".Soil:</td></tr>
+    <tr><td>Wasserstand (roh)</td><td class="v">:="SmartHome_DB".Water:</td></tr>
+    <tr><td>Licht (roh)</td><td class="v">:="SmartHome_DB".Light:</td></tr>
+    <tr><td>Steam (roh)</td><td class="v">:="SmartHome_DB".Steam:</td></tr>
+    <tr><td>Heartbeat Haus</td><td class="v">:="SmartHome_DB".EspHeartbeat:</td></tr>
+  </table>
+</div>
+
+<div class="box">
+  <div class="row"><span>LED (:="SmartHome_DB".Cmd_LED:)</span>
+    <span>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_LED' value="1"><button class="on">An</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_LED' value="0"><button class="off">Aus</button></form>
+    </span></div>
+  <div class="row"><span>L&uuml;fter (:="SmartHome_DB".Cmd_Fan:)</span>
+    <span>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Fan' value="1"><button class="on">An</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Fan' value="0"><button class="off">Aus</button></form>
+    </span></div>
+  <div class="row"><span>Pumpe (:="SmartHome_DB".Cmd_Pump:)</span>
+    <span>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Pump' value="1"><button class="on">An</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Pump' value="0"><button class="off">Aus</button></form>
+    </span></div>
+  <div class="row"><span>Buzzer (:="SmartHome_DB".Cmd_Buzzer:)</span>
+    <span>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Buzzer' value="1"><button class="on">An</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Buzzer' value="0"><button class="off">Aus</button></form>
+    </span></div>
+  <div class="row"><span>T&uuml;r (:="SmartHome_DB".Cmd_Servo:)</span>
+    <span>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Servo' value="70"><button class="on">Auf</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Servo' value="180"><button class="off">Zu</button></form>
+    </span></div>
+</div>
+
+<p style="font-size:12px;color:#666">Seite aktualisiert sich alle 3 Sekunden. Pumpe nur mit Wasser im Becken einschalten.</p>
+</body>
+</html>
