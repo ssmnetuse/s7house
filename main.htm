@@ -2,7 +2,7 @@
 <!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Fan' -->
 <!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Pump' -->
 <!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Buzzer' -->
-<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_Servo' -->
+<!-- AWP_In_Variable Name='"SmartHome_DB".Cmd_DoorOpen' -->
 <!DOCTYPE html>
 <html>
 <head>
@@ -60,10 +60,10 @@
       <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Buzzer' value="1"><button class="on">An</button></form>
       <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Buzzer' value="0"><button class="off">Aus</button></form>
     </span></div>
-  <div class="row"><span>T&uuml;r (:="SmartHome_DB".Cmd_Servo:)</span>
+  <div class="row"><span>T&uuml;r offen (:="SmartHome_DB".Cmd_DoorOpen:)</span>
     <span>
-      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Servo' value="70"><button class="on">Auf</button></form>
-      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_Servo' value="180"><button class="off">Zu</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_DoorOpen' value="1"><button class="on">Auf</button></form>
+      <form method="post"><input type="hidden" name='"SmartHome_DB".Cmd_DoorOpen' value="0"><button class="off">Zu</button></form>
     </span></div>
 </div>
 
